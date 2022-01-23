@@ -11,6 +11,6 @@
 
 🗺 Vind je weg door onze applicatie
 
-* [🖥 Code](https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow)
-* [⚠️ Issues](https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/issues)
-* [🌐 Live site](https://boudewijnbout.github.io/saml-zelftestapp-campaign-website-flow/)
+* [🖥 Code](https://github.com/boudewijnbout/the-startup-chipper.dev)
+* [⚠️ Issues](https://github.com/boudewijnbout/the-startup-chipper.dev/issues)
+* [🌐 Live site](https://boudewijnbout.github.io/the-startup-chipper.dev/)
