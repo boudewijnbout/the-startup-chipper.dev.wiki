@@ -1,1 +1,3 @@
-Empty page.
+## Testen
+
+Het testen door de door ons geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Wij hadden alleen wel tijdens het bouwen veel onnodige CSS geschreven en zelfs uitgecommend. Deze zijn uiteraard in de uiteindelijke versie die op GitHub staat weggehaald. Ik was in eerste instantie ook vergeten om alt tags op images te zetten, dit soort kleine dingen kwamen tijdens het testen nog naar boven en zijn direct opgelost / aangepast.
