@@ -1,5 +1,3 @@
-# Debriefing
-
 Team: Shauri en Boudewijn
 <br>
 Datum: 10 januari 2022
