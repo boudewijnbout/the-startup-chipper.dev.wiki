@@ -17,3 +17,7 @@ Schermafbeelding Living styleguide
 </details>
 
 Wij vonden het de eerste twee weken van deze sprint echt enorm lastig om met een goed design voorstel te komen voor de landingspagina. Dit heeft ons dan ook veel tijd gekost. Wij kwamen maar niet op een idee, omdat chipper eigenlijk een leeg canvas is. Er was geen styleguide en geen schets voor de landingspagina. Gelukkig kwamen wij in verloop van de tweede week eindelijk met wat ideeën voor de landingspagina. Deze hebben wij in de website gebouwd, onze landingspagina is dan ook verre van perfect, maar het ging voor ons om de design ideeën waar Chippr iets mee zou kunnen. 
+
+## Iteraties
+
+Wat voor ons nieuw was in deze sprint was het gebruik van de drie iteraties. Hierbij was onze drie weekse sprint opgedeeld in één iteratie per week. Dit ging ons gelukkig niet al te moeilijk af. Het was wel te merken dat je met iteraties goed met afspreken met de opdrachtgever wat in welke iteratie gedaan gaat worden en wat niet. In onze eerste iteratie mochten wij beginnen met het maken van ontwerpen en het bedenken van ideeën voor de landingspagina. In de tweede iteratie begonnen wij met het bouwen van de landingspagina, maar hier kwamen nog steeds wel nieuwe ideeën in ons te boven die wij dan alsnog in de landingspagina konden verwerken. Iteratie twee liep eigenlijk vanzelf over in iteratie drie. Wij gingen in iteratie drie gewoon door met bouwen en begonnen met documenteren van het project.
