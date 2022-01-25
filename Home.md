@@ -8,6 +8,7 @@
 * [🔧 Bouwen](https://github.com/boudewijnbout/the-startup-chipper.dev/wiki/%F0%9F%94%A7-Bouwen)
 * [📤 Integreren](https://github.com/boudewijnbout/the-startup-chipper.dev/wiki/%F0%9F%93%A4-Integreren)
 * [🔬 Testen](https://github.com/boudewijnbout/the-startup-chipper.dev/wiki/%F0%9F%94%AC-Testen)
+* [♿ Toegankelijkheid](https://github.com/boudewijnbout/the-startup-chipper.dev/wiki/%E2%99%BF--Toegankelijkheid)
 
 🗺 Vind je weg door onze applicatie
 
