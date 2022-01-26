@@ -20,4 +20,16 @@ Wij vonden het de eerste twee weken van deze sprint echt enorm lastig om met een
 
 ## Iteraties
 
-Wat voor ons nieuw was in deze sprint was het gebruik van de drie iteraties. Hierbij was onze drie weekse sprint opgedeeld in één iteratie per week. Dit ging ons gelukkig niet al te moeilijk af. Het was wel te merken dat je met iteraties goed met afspreken met de opdrachtgever wat in welke iteratie gedaan gaat worden en wat niet. In onze eerste iteratie mochten wij beginnen met het maken van ontwerpen en het bedenken van ideeën voor de landingspagina. In de tweede iteratie begonnen wij met het bouwen van de landingspagina, maar hier kwamen nog steeds wel nieuwe ideeën in ons te boven die wij dan alsnog in de landingspagina konden verwerken. Iteratie twee liep eigenlijk vanzelf over in iteratie drie. Wij gingen in iteratie drie gewoon door met bouwen en begonnen met documenteren van het project.
+Wat voor ons nieuw was in deze sprint was het gebruik van de drie iteraties. Hierbij was onze drie weken durende sprint opgedeeld in één iteratie per week. Dit ging ons gelukkig niet al te moeilijk af. Het was wel te merken dat je met iteraties goed met afspreken met de opdrachtgever wat in welke iteratie gedaan gaat worden en wat niet.
+
+### Iteratie 1
+
+In onze eerste iteratie begonnen wij met het bedenken van ideeën en ontwerpen van de landingspagina. Het was niet per se onze voorkeur om hiermee te beginnen, maar dit waren de werkzaamheden die de opdrachtgever graag in iteratie 1 terug zag. Tijdens deze iteratie hadden wij een aantal feedback momenten om met de opdrachtgever te reflecteren op de door ons gemaakte schetsen en bedachte ideeën.
+
+### Iteratie 2
+
+In iteratie 2 waren wij nog volop bezig met het ontwerpen van de landingspagina, dit vonden wij namelijk erg lastig en wij konden niet direct met goede ideeën komen. Op een gegeven punt waren wij het er wel over eens dat wij gewoon moesten beginnen met bouwen ongeacht het design. Dit was eigenlijk de beste beslissing tot dan toe, want tijdens het bouwen van de landingspagina kwamen wij gelukkig steeds meer met een gevoel voor de website en met meer ideeën die wij ook daadwerkelijk konden verwerken.
+
+### Iteratie 3
+
+Iteratie 3 ging vooral om het bouwen van de landingspagina en het bijhouden van de documentatie en living styleguide. Eigenlijk was dit geen lastige iteratie, omdat dit heel erg leek op de normale manier van een sprint volgen op FDND.
